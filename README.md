@@ -10,6 +10,14 @@
 
 A one-page A4 resume for fashion and textile designers. Years run down a left column with the work beside them, and a Collections row under the contact line lists each season, its piece count and its fabrics. Playfair Display headings, clean Jost body text and a single fern green accent, with no photo.
 
+## Who this is for
+
+A one-page A4 resume for fashion and textile designers.
+
+## Keywords
+
+Selvedge resume template, Selvedge resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
